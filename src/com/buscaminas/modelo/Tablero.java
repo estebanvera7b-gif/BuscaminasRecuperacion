@@ -64,11 +64,12 @@ public abstract class Tablero implements Serializable {
         return contador;
     }
 
+  
     public void revelarVecinos(int fila, int col) {
         if (fila < 0 || fila >= TAMANO || col < 0 || col >= TAMANO) return;
         
         Casilla c = casillas[fila][col];
-        if (c.estaDescubierta() || c.esMina()) return;
+        if (c.estaDescubierta() || c.esMina() || c.esBandera()) return; // No abrir si hay bandera
 
         c.setDescubierta(true);
 
