@@ -1,5 +1,5 @@
 package com.buscaminas.modelo;
-
+// Casilla
 import java.io.Serializable;
 
 public class Casilla implements Serializable {
