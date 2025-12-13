@@ -32,7 +32,7 @@ class BuscaminasTest {
         System.out.println("Mina encontrada para el test en: " + fila + "," + col);
 
         // 2. Intentamos descubrir esa mina. 
-        // NO debería lanzar excepción de fin de juego todavía.
+        
         try {
             juego.descubrirCasilla(2, fila, col);
             System.out.println("✅ Éxito: El jugador sobrevivió a la primera explosión.");
