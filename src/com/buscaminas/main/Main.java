@@ -1,5 +1,5 @@
 package com.buscaminas.main;
-
+// Main
 import com.buscaminas.controlador.JuegoController;
 import com.buscaminas.vista.ConsolaVista;
 import com.buscaminas.excepciones.ExcepcionJuego;
