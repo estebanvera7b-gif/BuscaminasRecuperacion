@@ -1,5 +1,5 @@
 package com.buscaminas.modelo;
-
+//Tablero 
 import java.io.Serializable;
 import java.util.Random;
 
